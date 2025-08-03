@@ -6,6 +6,6 @@
   "author": "",
   "license": "Apache-2.0",
   "dependencies": {
-    "liblog_monitor.so": "file:./src/main/cpp/types/liblog_monitor"
+    "liblog_monitor.so": "file:./src/main/cpp/types/liblog_monitor",
   }
 }

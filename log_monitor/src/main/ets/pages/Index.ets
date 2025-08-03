@@ -1,7 +1,7 @@
 import { LogItemComponent } from '../components/LogItem';
 import { LogFilterComponent } from '../components/LogFilter';
 import { LogItem, LogManager } from '../model/LogModel';
-import { LogCollector } from '../model/LogCollector';
+import { LogCollector } from 'entry/src/main/ets/pages/LogCollector';
 import { MyDataSource } from '../common/MyDataSource';
 
 @Entry

@@ -1,6 +1,6 @@
 import { LogFilterComponent } from "log_monitor/src/main/ets/components/LogFilter";
 import { LogItemComponent } from "log_monitor/src/main/ets/components/LogItem";
-import { LogCollector } from "log_monitor/src/main/ets/model/LogCollector";
+import { LogCollector } from "./LogCollector";
 import { LogItem, LogManager } from "log_monitor/src/main/ets/model/LogModel";
 
 @Entry

@@ -1,5 +1,4 @@
-import hilog from '@ohos.hilog';
-import { LogItem, LogLevel, LogManager } from './LogModel';
+import { LogItem, LogLevel, LogManager } from 'log_monitor/src/main/ets/model/LogModel';
 
 /**
  * 日志收集器类

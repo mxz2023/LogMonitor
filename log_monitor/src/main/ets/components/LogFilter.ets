@@ -1,5 +1,5 @@
 import { LogFilter, LogLevel, LogManager } from '../model/LogModel';
-import { LogCollector } from '../model/LogCollector';
+import { LogCollector } from 'entry/src/main/ets/pages/LogCollector';
 
 @Component
 export struct LogFilterComponent {

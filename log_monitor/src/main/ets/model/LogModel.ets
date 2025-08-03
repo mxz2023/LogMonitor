@@ -1,4 +1,3 @@
-import { HashMap } from "@kit.ArkTS";
 
 /**
  * 日志级别枚举
