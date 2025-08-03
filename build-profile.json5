@@ -1,0 +1,60 @@
+{
+  "app": {
+    "signingConfigs": [
+      {
+        "name": "default",
+        "type": "HarmonyOS",
+        "material": {
+          "certpath": "/Users/gemini/.ohos/config/default_LogMonintor_rj1HrIi6MHYo6EaIuOXOkzoVoOOlt0Jm8eiKgfqyMQc=.cer",
+          "keyAlias": "debugKey",
+          "keyPassword": "0000001B3AEFA80D190DCB5DDB88EB6BE6EFED653127855367A60E9ACB083CBE18C7A2B01FEF820105BBF4",
+          "profile": "/Users/gemini/.ohos/config/default_LogMonintor_rj1HrIi6MHYo6EaIuOXOkzoVoOOlt0Jm8eiKgfqyMQc=.p7b",
+          "signAlg": "SHA256withECDSA",
+          "storeFile": "/Users/gemini/.ohos/config/default_LogMonintor_rj1HrIi6MHYo6EaIuOXOkzoVoOOlt0Jm8eiKgfqyMQc=.p12",
+          "storePassword": "0000001B3BCA1C9AEF51FF23C4DD7CA3DB0F0BD0C276FB4814568B959BA026183CD88BED059105B4066D1B"
+        }
+      }
+    ],
+    "products": [
+      {
+        "name": "default",
+        "signingConfig": "default",
+        "targetSdkVersion": "5.0.5(17)",
+        "compatibleSdkVersion": "5.0.5(17)",
+        "runtimeOS": "HarmonyOS",
+        "buildOption": {
+          "strictMode": {
+            "caseSensitiveCheck": true,
+            "useNormalizedOHMUrl": true
+          }
+        }
+      }
+    ],
+    "buildModeSet": [
+      {
+        "name": "debug",
+      },
+      {
+        "name": "release"
+      }
+    ]
+  },
+  "modules": [
+    {
+      "name": "entry",
+      "srcPath": "./entry",
+      "targets": [
+        {
+          "name": "default",
+          "applyToProducts": [
+            "default"
+          ]
+        }
+      ]
+    },
+    {
+      "name": "log_monitor",
+      "srcPath": "./log_monitor",
+    }
+  ]
+}
